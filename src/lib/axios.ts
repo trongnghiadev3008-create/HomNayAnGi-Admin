@@ -4,7 +4,7 @@ export const TOKEN_STORAGE_KEY = 'token';
 export const USER_STORAGE_KEY = 'admin_user';
 
 const rawApiUrl =
-  import.meta.env.VITE_API_URL || 'https://homnayangi-backend.onrender.com/api';
+  import.meta.env.VITE_API_URL?.trim() || 'https://homnayangi-api-mtfm.onrender.com/api';
 
 export const API_BASE_URL = rawApiUrl.trim().replace(/\/+$/, '');
 

@@ -1,6 +1,6 @@
 # 👑 Hôm Nay Ăn Gì? — Web Admin Dashboard
 
-Trang quản trị Web Admin xây dựng bằng **React 18 + Vite + TypeScript + Tailwind CSS + Axios + Recharts**, thiết kế theo ngôn ngữ **Luxury Dark Mode (`#121212`, `#1E1E1E`) & Gold (`#D4AF37`)** đồng bộ với ứng dụng Android và kết nối trực tiếp tới Backend REST API (`https://homnayangi-backend.onrender.com/api`).
+Trang quản trị Web Admin xây dựng bằng **React 18 + Vite + TypeScript + Tailwind CSS + Axios + Recharts**, thiết kế theo ngôn ngữ **Luxury Dark Mode (`#121212`, `#1E1E1E`) & Gold (`#D4AF37`)** đồng bộ với ứng dụng Android và kết nối trực tiếp tới Backend REST API (`https://homnayangi-api-mtfm.onrender.com/api`).
 
 ## ✨ Tính năng chính
 
@@ -23,7 +23,7 @@ Trang quản trị Web Admin xây dựng bằng **React 18 + Vite + TypeScript +
 Sao chép `.env.example` thành `.env` (hoặc khai báo trên Vercel Dashboard):
 
 ```env
-VITE_API_URL=https://homnayangi-backend.onrender.com/api
+VITE_API_URL=https://homnayangi-api-mtfm.onrender.com/api
 ```
 
 ## 🚀 Chạy dự án
